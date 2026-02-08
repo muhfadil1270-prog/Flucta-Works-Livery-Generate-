@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Flucta Works Livery Generator",
+  "description": "A professional tool for generating UV-mapped vehicle racing liveries. Created with the fad!L design system, Flucta Works provides high-quality, flat 2D textures ready for in-game use based on custom UV templates and reference styles.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
